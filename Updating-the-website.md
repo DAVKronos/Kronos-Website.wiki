@@ -1,0 +1,1 @@
+On a commit to the master, the website is updated automatically.
